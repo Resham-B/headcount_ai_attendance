@@ -84,7 +84,7 @@ def style_base_layout():
             transition: transform 0.25s ease-in-out !important;
         }
 
-        button [kind="tertiary"] {
+        button[data-testid="stBaseButton-tertiary"] {
             border-radius: 1.5rem !important;
             background: black !important;
             color: white !important;
