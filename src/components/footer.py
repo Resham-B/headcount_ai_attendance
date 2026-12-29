@@ -6,6 +6,6 @@ def footer_home():
             <p>Built for testing and demonstration purposes only.</p>
             
         </div>
-        
-
+ 
     """, unsafe_allow_html= True)
+    

@@ -1,16 +1,14 @@
 import streamlit as st
 
 def style_background_home():
-    
-    
     st.markdown("""
     <style>
         .stApp {
-            background:#9a74b5 !important;
+            background:#674a7d !important;
         }
         .stApp div[data-testid="stColumn"] {
             background-color:#d9b6f2 !important;
-            padding:1rem !important;
+            padding:1.5rem !important;
             border-radius: 1rem !important;
         }        
     </style>
@@ -24,7 +22,7 @@ def style_background_dashboard():
     st.markdown("""
     <style>
         .stApp {
-            background:#a48dba !important;
+            background:#d9b6f2 !important;
         }
         
     </style>
@@ -38,8 +36,8 @@ def style_base_layout():
     st.markdown("""
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
-        @import url('https://fonts.googleapis.com/css2?family=Ribeye+Marrow&display=swap');
-
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+        
         #MainMenu, footer, header {
             visibility: hidden;
         }
@@ -48,27 +46,27 @@ def style_base_layout():
         }
       
         h3, h4, p {
-            font-family: 'Passion One', sans-serif;
+            font-family: 'Outfit', sans-serif;
         }
         h1 {
             font-family: 'Passion One', sans-serif !important;
-            font-size: 3.5rem !important;
-            line-height:1.1 1important;
+            font-size: 5.5rem !important;
+            line-height:1.1 !important;
             margin-bottom:0rem !important;
-            color: #E0E3FF !important;
+            
 
         }
 
         h2 {
-            # font-family: 'Ribeye Marrow', sans-serif !important;
             font-family: 'Passion One', sans-serif !important;
-            font-size: 2rem !important;
-            line-height:1.1 1important;
+            # font-family: 'Passion One', sans-serif !important;
+            font-size: 2.5rem !important;
+            line-height:1.1 !important;
             margin-bottom:0rem !important;
-            color: #340b52 !important;
+            # color: #FFFFFF !important;
         }
 
-        button {
+        button[data-testid="stBaseButton-primary"] {
             border-radius: 1.5rem !important;
             background: orange !important;
             color: white !important;
@@ -77,9 +75,9 @@ def style_base_layout():
             transition: transform 0.25s ease-in-out !important;
         }
 
-        button [kind="secondary"] {
+        button[data-testid="stBaseButton-secondary"] {
             border-radius: 1.5rem !important;
-            background: red !important;
+            background: #702ca3 !important;
             color: white !important;
             padding: 10px 20px !important;
             border: none !important;
@@ -95,7 +93,7 @@ def style_base_layout():
             transition: transform 0.25s ease-in-out !important;
         }
         button:hover{
-        transform :scale(1.15) }
+        transform :scale(1.08) }
 
     </style>
 

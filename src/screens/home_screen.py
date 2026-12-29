@@ -14,14 +14,14 @@ def home_screen():
 
     with col1:
         st.header("Are you a teacher?")
-        st.image('https://cdn-icons-png.flaticon.com/512/8363/8363745.png', width=180)
-        if st.button('Teacher portal',type='primary', icon=":material/double_arrow:", icon_position='right'):
+        st.image('src/ui/teacher_img.png', width=180)
+        if st.button('Teacher portal', icon=":material/double_arrow:", icon_position='right'):
             st.session_state['login_type']='teacher'
             st.rerun()
     with col2:
         st.header("Are you a student?")
-        st.image("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxbapwLZkZ-SsZfJ4GHuvbJdzsBRRJCnlxPZy45kuUBw&s=10", width=180)
+        st.image("src/ui/student_img.png", width=180)
         if st.button('Student portal', icon=":material/double_arrow:", icon_position='right'):
             st.session_state['login_type']='student'
             st.rerun()
-    footer_home()
+    footer_home()  
